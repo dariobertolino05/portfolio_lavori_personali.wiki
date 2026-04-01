@@ -1,1 +1,1 @@
-<a href="https://github.com/dariobertolino05/portfolio_lavori_personali/wiki/Lavori">Lavori locandine</a>
+<a href="https://github.com/dariobertolino05/portfolio_lavori_personali/wiki/Lavori_locandine">Lavori locandine</a>
