@@ -1,4 +1,4 @@
-Benvenuti nella pagina del mio portfolio!
+<h1>Benvenuti nella pagina del mio portfolio!</h1>
 Io sono Dario Bertolino. Tre curiosità su di me:
 1) Cambio spesso i calendari nelle case delle persone e in posti pubblici
 2) Mi piace molto la luce del sole
