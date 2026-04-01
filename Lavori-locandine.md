@@ -1,4 +1,4 @@
-<h1>Pagina dei lavori</h1>
+<h1>Pagina dei lavori sulle locandine</h1>
 Questa è la pagina dei miei lavori. <br>
 Spero vi piaccia!!! <br>
 <hr>
